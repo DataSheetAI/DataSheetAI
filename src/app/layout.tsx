@@ -23,6 +23,10 @@ const newsreader = Newsreader({
 export const metadata: Metadata = {
   title: "DataSheetAI — AI spreadsheet workspace",
   description: "Excel-style grids, formulas, and context-aware AI—bring your own API key.",
+  icons: {
+    icon: [{ url: "/data.png", type: "image/png" }],
+    apple: [{ url: "/data.png", type: "image/png" }],
+  },
 };
 
 export default function RootLayout({
